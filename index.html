@@ -81,6 +81,8 @@ input:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid 
 .sw{appearance:none;-webkit-appearance:none;width:51px!important;height:31px;flex:none!important;border-radius:16px;background:var(--fill)!important;position:relative;cursor:pointer;margin-left:auto;transition:background .2s;min-height:0!important}
 .sw::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2);transition:transform .2s}
 .sw:checked{background:var(--green)!important}.sw:checked::after{transform:translateX(20px)}
+.tg{display:inline-block;min-width:26px;font-size:13px;font-weight:600;color:var(--blue);font-variant-numeric:tabular-nums}
+.ssn{font-size:13px;color:var(--blue);margin-top:2px}
 .foot{font-size:13px;color:var(--sec);margin:8px 16px 0}
 @media(prefers-reduced-motion:reduce){#sheet,.prog i,.sw,.sw::after{transition:none}}
 </style>
@@ -99,17 +101,17 @@ input:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid 
 </nav>
 <script>
 {
-const CAT={'Press de banca':'Escápulas juntas, baja a media altura del pecho y empuja sin despegar glúteos.','Press inclinado con mancuernas':'Banco a 30°. Baja controlado hasta sentir estiramiento.','Fondos en paralelas':'Torso inclinado al frente; baja hasta 90° de codo.','Cruce de poleas':'Lleva las manos abajo y al centro apretando el pecho.','Jalón con agarre cerrado':'Agarre neutro o cerrado, pecho arriba, lleva el maneral al esternón.'+' Si te molesta el agarre, usa straps (correas).','Dominadas':'Sube hasta pasar la barbilla y baja completo. Si no salen, usa jalón.','Jalón al pecho':'Pecho arriba, barra a la clavícula, codos hacia abajo. Si te molesta el agarre, usa straps (correas).','Remo con barra':'Torso a 45°, espalda neutra, barra al ombligo. Si te molesta el agarre, usa straps (correas).','Remo con mancuerna':'Apoyado en banco, jala el codo hacia la cadera. Si te molesta el agarre, usa straps (correas).','Remo en polea baja':'Erguido, jala al abdomen y junta escápulas. Si te molesta el agarre, usa straps (correas).','Peso muerto':'Barra pegada a las piernas, espalda neutra.','Sentadilla':'Rodillas siguen la punta del pie; baja a paralelo o más.','Prensa de piernas':'Espalda baja pegada; no bloquees rodillas arriba.','Zancadas':'Paso largo, rodilla trasera casi al suelo. Reps por pierna.','Peso muerto rumano':'Cadera atrás, rodillas suaves, siente el femoral. Si te molesta el agarre, usa straps (correas).','Extensión de cuádriceps':'Aprieta 1 s arriba y baja lento.','Curl femoral':'Cadera pegada al banco todo el recorrido.','Hip thrust':'Empuja con talones, aprieta glúteo arriba 1 s.','Elevación de talones':'Estira abajo, sube a puntas con pausa.','Press militar':'De pie, abdomen firme, sin arquear la espalda.','Press de hombro con mancuernas':'Baja a la altura de las orejas y empuja.','Elevaciones laterales':'Sube hasta el hombro sin balanceo.','Face pull':'Cuerda a la cara, codos altos, separa las manos al final.','Curl con barra':'Codos fijos, sin balancear el torso. Si te molesta el agarre, usa straps (correas).','Curl martillo':'Agarre neutro, controla la bajada.','Curl en banco Scott':'Extiende casi completo, sin rebotar.','Press francés':'Codos fijos, baja hacia la frente.','Extensión de tríceps en polea':'Codos pegados, extiende completo.','Plancha':'Cuerpo recto, aprieta abdomen y glúteos. Reps = segundos.','Elevación de piernas colgado':'Sin balanceo, controla la bajada.','Rueda abdominal':'Rueda al frente sin hundir la espalda.','Crunch en polea':'Enrolla la columna llevando los codos a las rodillas.','Caminadora inclinada':'Inclinación 8–12 %, paso rápido. Reps = minutos.','Bicicleta':'Resistencia moderada. Reps = minutos.'};
+const CAT={'Press de pecho en máquina':'Respaldo firme, empuja sin bloquear codos y regresa lento.','Press de pecho con mancuernas':'Banco plano, baja hasta sentir estiramiento y junta arriba sin chocar.','Press de hombro en máquina':'Espalda pegada al respaldo, empuja hasta casi extender.','Curl con mancuernas':'Codos fijos, gira la palma hacia arriba al subir.','Sentadilla búlgara':'Pie trasero en el banco, baja recto hasta casi tocar con la rodilla. Reps por pierna.','Elevación de talones sentado':'Rodillas a 90°, sube a puntas con pausa arriba.','Abducción de cadera':'En máquina, abre las piernas con control y aprieta glúteo 1 s.','Elevación de piernas en banco':'Acostado, sube las piernas rectas sin despegar la espalda baja.','Extensión de tríceps sobre la cabeza':'Con cuerda en polea, codos junto a la cabeza, extiende completo.','Elevaciones laterales en polea':'Una mano a la vez, sube hasta el hombro.','Plancha lateral':'Apoyado en el antebrazo, cadera arriba en línea recta. Reps = segundos por lado.','Pájaros (deltoide posterior)':'Torso inclinado o en máquina pec deck invertida, abre los brazos llevando los codos atrás.','Press inclinado con mancuernas':'Banco a 30°. Baja controlado hasta sentir estiramiento.','Fondos en paralelas':'Torso inclinado al frente; baja hasta 90° de codo.','Cruce de poleas':'Lleva las manos abajo y al centro apretando el pecho.','Jalón con agarre cerrado':'Agarre neutro o cerrado, pecho arriba, lleva el maneral al esternón.'+' Si te molesta el agarre, usa straps (correas).','Dominadas':'Sube hasta pasar la barbilla y baja completo. Si no salen, usa jalón.','Jalón al pecho':'Pecho arriba, barra a la clavícula, codos hacia abajo. Si te molesta el agarre, usa straps (correas).','Remo con barra':'Torso a 45°, espalda neutra, barra al ombligo. Si te molesta el agarre, usa straps (correas).','Remo con mancuerna':'Apoyado en banco, jala el codo hacia la cadera. Si te molesta el agarre, usa straps (correas).','Remo en polea baja':'Erguido, jala al abdomen y junta escápulas. Si te molesta el agarre, usa straps (correas).','Peso muerto':'Barra pegada a las piernas, espalda neutra.','Prensa de piernas':'Espalda baja pegada; no bloquees rodillas arriba.','Zancadas':'Paso largo, rodilla trasera casi al suelo. Reps por pierna.','Peso muerto rumano':'Con mancuernas o barra. Cadera atrás, rodillas suaves, siente el femoral. Si te molesta el agarre, usa straps (correas).','Extensión de cuádriceps':'Aprieta 1 s arriba y baja lento.','Curl femoral':'Cadera pegada al banco todo el recorrido.','Hip thrust':'Empuja con talones, aprieta glúteo arriba 1 s.','Elevación de talones':'Estira abajo, sube a puntas con pausa.','Press militar':'De pie, abdomen firme, sin arquear la espalda.','Press de hombro con mancuernas':'Baja a la altura de las orejas y empuja.','Elevaciones laterales':'Sube hasta el hombro sin balanceo.','Face pull':'Cuerda a la cara, codos altos, separa las manos al final.','Curl con barra':'Codos fijos, sin balancear el torso. Si te molesta el agarre, usa straps (correas).','Curl martillo':'Agarre neutro, controla la bajada.','Curl en banco Scott':'Extiende casi completo, sin rebotar.','Press francés':'Codos fijos, baja hacia la frente.','Extensión de tríceps en polea':'Codos pegados, extiende completo.','Plancha':'Cuerpo recto, aprieta abdomen y glúteos. Reps = segundos.','Elevación de piernas colgado':'Sin balanceo, controla la bajada.','Rueda abdominal':'Rueda al frente sin hundir la espalda.','Crunch en polea':'Enrolla la columna llevando los codos a las rodillas.','Caminadora inclinada':'Inclinación 8–12 %, paso rápido. Reps = minutos.','Bicicleta':'Resistencia moderada. Reps = minutos.'};
 const TIP={};for(const k in CAT)TIP[k.toLowerCase()]=CAT[k];
 document.getElementById('cat').innerHTML=Object.keys(CAT).map(k=>`<option value="${k}">`).join('');
 const WD=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
 // Rutina diseñada: recomposición, intermedio, 60 min, todo el cuerpo equilibrado
 const PLAN=[
-{name:'Torso A',wd:1,ex:[['Press de banca',4,'6-8',150],['Remo con barra',4,'6-8',150],['Press militar',3,'8-10',120],['Jalón al pecho',3,'10-12',90],['Curl con barra',2,'10-12',60],['Extensión de tríceps en polea',2,'12-15',60]]},
-{name:'Pierna A',wd:2,ex:[['Sentadilla',4,'6-8',150],['Peso muerto rumano',3,'8-10',120],['Prensa de piernas',3,'10-12',90],['Curl femoral',3,'10-12',60],['Elevación de talones',3,'12-15',45],['Plancha',3,'45',45]]},
-{name:'Torso B',wd:4,ex:[['Press inclinado con mancuernas',4,'8-10',120],['Jalón con agarre cerrado',3,'8-10',120],['Press de hombro con mancuernas',3,'10-12',90],['Remo con mancuerna',3,'10-12',90],['Elevaciones laterales',3,'12-15',60],['Curl martillo',2,'12',60]]},
-{name:'Pierna B',wd:5,ex:[['Hip thrust',4,'8-10',120],['Zancadas',3,'10',90],['Extensión de cuádriceps',3,'12-15',60],['Curl femoral',3,'12-15',60],['Elevación de piernas colgado',3,'10-12',60],['Caminadora inclinada',1,'15',0]]},
-{name:'Día extra',wd:6,opt:true,ex:[['Fondos en paralelas',3,'8-10',90],['Face pull',3,'15',60],['Curl en banco Scott',3,'10-12',60],['Press francés',3,'10-12',60],['Elevaciones laterales',3,'15',60],['Rueda abdominal',3,'10',60]]}
+{name:'Torso A',wd:1,ex:[['Press de pecho en máquina',4,'8-10',0,1],['Remo en polea baja',4,'8-10',90],['Press inclinado con mancuernas',3,'10-12',0,1],['Jalón con agarre cerrado',3,'10-12',90],['Elevaciones laterales',3,'12-15',0,1],['Face pull',3,'15',60],['Curl con mancuernas',3,'10-12',0,1],['Extensión de tríceps en polea',3,'12-15',60]]},
+{name:'Pierna A',wd:2,ex:[['Sentadilla búlgara',3,'8-10',0,1],['Elevación de talones',3,'12-15',90],['Prensa de piernas',4,'10-12',0,1],['Curl femoral',4,'10-12',90],['Peso muerto rumano',3,'8-10',0,1],['Plancha',3,'45',60],['Extensión de cuádriceps',3,'12-15',0,1],['Crunch en polea',3,'12-15',60]]},
+{name:'Torso B',wd:4,ex:[['Press de pecho con mancuernas',4,'8-10',0,1],['Jalón al pecho',4,'8-10',90],['Press de hombro en máquina',3,'10-12',0,1],['Remo con mancuerna',3,'10-12',90],['Cruce de poleas',3,'12-15',0,1],['Pájaros (deltoide posterior)',3,'15',60],['Curl martillo',3,'10-12',0,1],['Extensión de tríceps sobre la cabeza',3,'12',60]]},
+{name:'Pierna B',wd:5,ex:[['Hip thrust',4,'8-10',0,1],['Elevación de talones sentado',4,'12-15',90],['Zancadas',3,'10',0,1],['Curl femoral',3,'12',90],['Extensión de cuádriceps',3,'12-15',0,1],['Abducción de cadera',3,'15',60],['Elevación de piernas en banco',3,'12',0,1],['Plancha lateral',3,'30',60],['Caminadora inclinada',1,'10',0]]},
+{name:'Día extra',wd:6,opt:true,ex:[['Fondos en paralelas',3,'8-10',0,1],['Remo en polea baja',3,'10-12',90],['Curl en banco Scott',3,'10-12',0,1],['Extensión de tríceps en polea',3,'12-15',60],['Elevaciones laterales en polea',3,'15',0,1],['Face pull',3,'15',60],['Rueda abdominal',3,'10',0,1],['Plancha lateral',3,'30',60]]}
 ];
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -117,12 +119,13 @@ const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36).sli
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const pdate=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const num=v=>{const n=parseFloat(String(v??'').replace(',','.'));return isNaN(n)?0:n};
-const fresh=()=>PLAN.map((p,i)=>({id:'d'+i,name:p.name,wd:p.wd,opt:!!p.opt,order:i,ex:p.ex.map((e,j)=>({id:'d'+i+'e'+j,name:e[0],sets:e[1],reps:e[2],kg:'',rest:e[3]}))}));
+const fresh=()=>PLAN.map((p,i)=>({id:'d'+i,name:p.name,wd:p.wd,opt:!!p.opt,order:i,ex:p.ex.map((e,j)=>({id:'d'+i+'e'+j,name:e[0],sets:e[1],reps:e[2],kg:'',rest:e[3],ss:!!e[4]}))}));
 const LS='mirutina.v1';
 let S={days:[],logs:[],active:null,tab:'hoy',sel:null,unsaved:false};
 try{const o=JSON.parse(localStorage.getItem(LS)||'{}');S.days=o.days||[];S.logs=o.logs||[];S.active=o.active||null;S.tab=o.tab||'hoy'}catch(e){}
+try{const o=JSON.parse(localStorage.getItem(LS)||'{}');if(o.planV!==2&&!(o.logs||[]).length)S.days=[]}catch(e){}
 if(!S.days.length){S.days=fresh();S.unsaved=true}
-const persist=()=>{try{localStorage.setItem(LS,JSON.stringify({days:S.unsaved?[]:S.days,logs:S.logs,active:S.active,tab:S.tab}))}catch(e){}};
+const persist=()=>{try{localStorage.setItem(LS,JSON.stringify({days:S.unsaved?[]:S.days,logs:S.logs,active:S.active,tab:S.tab,planV:2}))}catch(e){}};
 let db=null,DP='',LP='';
 const dbSet=(p,o)=>{if(db)db.doc(p).set(JSON.parse(JSON.stringify(o))).catch(()=>{})};
 const dbDel=p=>{if(db)db.doc(p).delete().catch(()=>{})};
@@ -135,6 +138,8 @@ const dayOf=id=>S.days.find(d=>d.id==id);
 const lastFor=n=>{n=(n||'').toLowerCase();for(const l of [...S.logs].sort((a,b)=>b.ts-a.ts)){const e=l.ex.find(x=>x.name.toLowerCase()==n);if(e&&e.sets.some(s=>s.ok))return e.sets.filter(s=>s.ok)}return null};
 const lastTxt=n=>{const s=lastFor(n);return s?'Última vez '+s.map(x=>esc(x.kg||0)+'×'+esc(x.r)).join(' · '):''};
 const isCardio=e=>/caminadora|bicicleta/i.test(e.name);
+const tags=xs=>{let L=0,n=0;return xs.map((e,i)=>{const prev=i>0&&xs[i-1].ss;if(prev)n++;else{L++;n=1}const pair=e.ss&&i<xs.length-1||prev;return String.fromCharCode(64+L)+(pair?n:'')})};
+const tag=t=>`<span class="tg">${t}</span>`;
 const exLine=e=>isCardio(e)?esc(e.reps)+' min':esc(e.sets)+' × '+esc(e.reps)+(num(e.kg)?' · '+esc(e.kg)+' kg':'');
 let toastT,undoFn;
 const toast=(m,fn)=>{$('#tmsg').textContent=m;undoFn=fn;$('#tundo').style.display=fn?'':'none';$('#toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('#toast').classList.remove('on'),4500)};
@@ -154,18 +159,18 @@ function vHoy(){
  const when=d.wd==w?'Hoy':d.wd>=0?WD[d.wd]:'Sin día fijo';
  return `<div class="nav"><span class="cap">${esc(when)}${d.opt?' · opcional':''}</span></div><h1>${esc(d.name||'Sin nombre')}</h1>
  <div class="seg">${ds.map(x=>`<button data-a="sel" data-id="${x.id}" aria-pressed="${x.id==id}">${esc(x.name||'Día')}</button>`).join('')}</div>
- <div class="grp">${d.ex.map(e=>{const lt=lastTxt(e.name);return `<button class="cell" data-a="ex" data-d="${d.id}" data-e="${e.id}"><div class="grow"><div>${esc(e.name||'Ejercicio')}</div>${lt?`<div class="sub">${lt}</div>`:''}</div><span class="val">${exLine(e)}</span></button>`}).join('')||'<div class="cell sub">Sin ejercicios</div>'}</div>
- <p class="foot">${d.ex.length} ejercicios · ${d.ex.filter(e=>!isCardio(e)).reduce((a,e)=>a+num(e.sets),0)} series · unos 60 min</p>
+ <div class="grp">${(T=>d.ex.map((e,q)=>{const lt=lastTxt(e.name);return `<button class="cell" data-a="ex" data-d="${d.id}" data-e="${e.id}">${tag(T[q])}<div class="grow"><div>${esc(e.name||'Ejercicio')}</div>${lt?`<div class="sub">${lt}</div>`:''}</div><span class="val">${exLine(e)}</span></button>`}).join(''))(tags(d.ex))||'<div class="cell sub">Sin ejercicios</div>'}</div>
+ <p class="foot">${d.ex.length} ejercicios · ${d.ex.filter((e,q)=>e.ss&&q<d.ex.length-1).length} superseries · ${d.ex.filter(e=>!isCardio(e)).reduce((a,e)=>a+num(e.sets),0)} series · unos 60 min</p>
  <button class="cta" data-a="start" data-id="${d.id}">Empezar</button>`;
 }
 function vActive(){
  const a=S.active,done=a.ex.reduce((n,e)=>n+e.sets.filter(s=>s.ok).length,0),tot=a.ex.reduce((n,e)=>n+e.sets.length,0);
  return `<div class="nav"><button class="link" data-a="discard">Cancelar</button><button class="link b" data-a="finish">Terminar</button></div>
  <h1>${esc(a.name)}</h1><div class="prog"><i style="width:${tot?done/tot*100:0}%"></i></div><p class="foot" style="margin:0 0 6px">${done} de ${tot} series</p>
- ${a.ex.map((e,i)=>{const c=isCardio(e);return `<h2>${esc(e.name)}</h2><div class="grp"><div class="exh">${TIP[e.name.toLowerCase()]?`<div class="sub" style="margin:0 0 4px">${esc(TIP[e.name.toLowerCase()])}</div>`:''}<div class="sub" style="margin:0">Objetivo ${esc(e.reps)} ${c?'min':'reps'}${e.rest?' · descanso '+esc(e.rest)+' s':''}</div>${lastTxt(e.name)?`<div class="sub">${lastTxt(e.name)}</div>`:''}</div>
+ ${(T=>a.ex.map((e,i)=>{const c=isCardio(e),ssn=e.ss&&i<a.ex.length-1,prv=i>0&&a.ex[i-1].ss;return `<h2>${T[i]} · ${esc(e.name)}</h2><div class="grp"><div class="exh">${TIP[e.name.toLowerCase()]?`<div class="sub" style="margin:0 0 4px">${esc(TIP[e.name.toLowerCase()])}</div>`:''}<div class="sub" style="margin:0">Objetivo ${esc(e.reps)} ${c?'min':'reps'}${ssn?'':e.rest?' · descanso '+esc(e.rest)+' s'+(prv?' al terminar la superserie':''):''}</div>${ssn?`<div class="ssn">Superserie: sin descanso, pasa a ${T[i+1]}</div>`:''}${lastTxt(e.name)?`<div class="sub">${lastTxt(e.name)}</div>`:''}</div>
  <div class="sets"><span></span><span class="h">${c?'Nivel':'kg'}</span><span class="h">${c?'Min':'Reps'}</span><span></span>
  ${e.sets.map((s,j)=>`<span class="n">${j+1}</span><input id="kg-${i}-${j}" class="${s.ok?'ok':''}" inputmode="decimal" placeholder="–" data-f="kg" data-i="${i}" data-j="${j}" value="${esc(s.kg)}" aria-label="Peso serie ${j+1}"><input id="r-${i}-${j}" inputmode="numeric" data-f="r" data-i="${i}" data-j="${j}" value="${esc(s.r)}" aria-label="Repeticiones serie ${j+1}"><button class="ck" data-a="chk" data-i="${i}" data-j="${j}" aria-pressed="${!!s.ok}" aria-label="Serie ${j+1} hecha">${check}</button>`).join('')}</div>
- <div style="display:flex;justify-content:space-between;padding:0 8px 6px"><button class="link" data-a="addset" data-i="${i}">Añadir serie</button>${e.sets.length>1?`<button class="link" style="color:var(--sec)" data-a="rmset" data-i="${i}">Quitar</button>`:''}</div></div>`}).join('')}
+ <div style="display:flex;justify-content:space-between;padding:0 8px 6px"><button class="link" data-a="addset" data-i="${i}">Añadir serie</button>${e.sets.length>1?`<button class="link" style="color:var(--sec)" data-a="rmset" data-i="${i}">Quitar</button>`:''}</div></div>`}).join(''))(tags(a.ex))}
  <button class="cta" data-a="finish">Terminar entrenamiento</button>`;
 }
 function vRut(){
@@ -173,7 +178,7 @@ function vRut(){
  return `<div class="nav"><span></span><button class="link" data-a="addday">Añadir día</button></div><h1>Rutina</h1>
  ${ds.map(d=>`<h2>${esc(d.wd>=0?WD[d.wd]:'Sin día fijo')}${d.opt?' · opcional':''}</h2><div class="grp">
  <button class="cell" data-a="day" data-d="${d.id}"><b class="grow" style="font-weight:600">${esc(d.name||'Sin nombre')}</b><span class="chev">›</span></button>
- ${d.ex.map(e=>`<button class="cell" data-a="ex" data-d="${d.id}" data-e="${e.id}"><span class="grow">${esc(e.name||'Ejercicio')}</span><span class="val">${exLine(e)}</span><span class="chev">›</span></button>`).join('')}
+ ${(T=>d.ex.map((e,q)=>`<button class="cell" data-a="ex" data-d="${d.id}" data-e="${e.id}">${tag(T[q])}<span class="grow">${esc(e.name||'Ejercicio')}</span><span class="val">${exLine(e)}</span><span class="chev">›</span></button>`).join(''))(tags(d.ex))}
  <button class="cell" data-a="addex" data-d="${d.id}" style="color:var(--blue)">Añadir ejercicio</button></div>`).join('')}
  <p class="foot" style="margin-top:20px">Toca cualquier ejercicio para cambiarlo. Pensada para recomposición: básicos pesados al inicio de cada día y accesorios a 10–15 reps.</p>`;
 }
@@ -209,10 +214,12 @@ function exSheet(d,e,isNew){
  <div class="f"><span>Series</span>${stepper('sx-s',num(e.sets)||1)}</div>
  <div class="f"><label for="sx-r">Reps</label><input id="sx-r" value="${esc(e.reps)}" placeholder="8-10"></div>
  <div class="f"><label for="sx-k">Peso (kg)</label><input id="sx-k" inputmode="decimal" value="${esc(e.kg)}" placeholder="Opcional"></div>
- <div class="f"><span>Descanso</span>${stepper('sx-t',num(e.rest),' s')}</div></div>
+ <div class="f"><span>Descanso</span>${stepper('sx-t',num(e.rest),' s')}</div>
+ <div class="f"><label for="sx-ss" style="width:auto">Superserie con el siguiente</label><input type="checkbox" class="sw" id="sx-ss" ${e.ss?'checked':''}></div></div>
+ <p class="foot">En superserie pasas directo al siguiente ejercicio; el descanso cuenta al terminar el par.</p>
  ${TIP[(e.name||'').toLowerCase()]?`<p class="foot">${esc(TIP[e.name.toLowerCase()])}</p>`:''}
  ${isNew?'':`<div class="grp" style="margin-top:22px">${k>0?'<button class="cell" data-x="up">Mover arriba</button>':''}${k<d.ex.length-1?'<button class="cell" data-x="down">Mover abajo</button>':''}<button class="cell red" data-x="del">Eliminar ejercicio</button></div>`}`,
- ()=>{const n=$('#sx-n').value.trim();if(isNew&&!n)return;e.name=n||e.name;e.sets=+$('#sx-s').dataset.v;e.reps=$('#sx-r').value.trim()||e.reps;e.kg=$('#sx-k').value.trim();e.rest=+$('#sx-t').dataset.v;if(isNew)d.ex.push(e);saveDay(d)});
+ ()=>{const n=$('#sx-n').value.trim();if(isNew&&!n)return;e.name=n||e.name;e.sets=+$('#sx-s').dataset.v;e.reps=$('#sx-r').value.trim()||e.reps;e.kg=$('#sx-k').value.trim();e.rest=+$('#sx-t').dataset.v;e.ss=$('#sx-ss').checked;if(isNew)d.ex.push(e);saveDay(d)});
  $('#sx-s').dataset.min=1;const t=$('#sx-t');t.dataset.step=15;t.dataset.u=' s';t.dataset.min=0;
  sheetAct=x=>{if(x=='up'||x=='down'){sheetSave();const j=x=='up'?k-1:k+1;[d.ex[j],d.ex[k]]=[d.ex[k],d.ex[j]];saveDay(d);closeSheet(false)}
   if(x=='del'){d.ex.splice(k,1);saveDay(d);closeSheet(false);toast('Ejercicio eliminado',()=>{d.ex.splice(k,0,e);saveDay(d);render()})}};
@@ -246,8 +253,8 @@ $('#v').addEventListener('click',ev=>{
  else if(a=='addday')daySheet({id:uid(),name:'',wd:-1,opt:false,order:Math.max(-1,...S.days.map(x=>x.order??0))+1,ex:[]},true);
  else if(a=='log')logSheet(S.logs.find(x=>x.id==b.dataset.id));
  else if(a=='reset'){S.days=fresh();S.unsaved=false;S.days.forEach(x=>dbSet(DP+'/'+x.id,x));render()}
- else if(a=='start'){const dd=dayOf(b.dataset.id);S.active={dayId:dd.id,name:dd.name||'Entrenamiento',start:Date.now(),ex:dd.ex.map(e=>{const ls=lastFor(e.name)||[];return{name:e.name||'Ejercicio',reps:e.reps,rest:num(e.rest),sets:Array.from({length:Math.max(1,num(e.sets))},(_,j)=>({kg:ls[j]?ls[j].kg:(e.kg??''),r:ls[j]?ls[j].r:String(e.reps).split('-').pop(),ok:false}))}})};render();scrollTo(0,0)}
- else if(a=='chk'){const e=S.active.ex[+b.dataset.i],s=e.sets[+b.dataset.j];s.ok=!s.ok;if(s.ok)startT(e.rest);else stopT();const y=scrollY;render();scrollTo(0,y)}
+ else if(a=='start'){const dd=dayOf(b.dataset.id);S.active={dayId:dd.id,name:dd.name||'Entrenamiento',start:Date.now(),ex:dd.ex.map(e=>{const ls=lastFor(e.name)||[];return{name:e.name||'Ejercicio',reps:e.reps,rest:num(e.rest),ss:!!e.ss,sets:Array.from({length:Math.max(1,num(e.sets))},(_,j)=>({kg:ls[j]?ls[j].kg:(e.kg??''),r:ls[j]?ls[j].r:String(e.reps).split('-').pop(),ok:false}))}})};render();scrollTo(0,0)}
+ else if(a=='chk'){const e=S.active.ex[+b.dataset.i],s=e.sets[+b.dataset.j];s.ok=!s.ok;const ii=+b.dataset.i;if(s.ok){if(e.ss&&ii<S.active.ex.length-1)stopT();else startT(e.rest)}else stopT();const y=scrollY;render();scrollTo(0,y)}
  else if(a=='addset'){const e=S.active.ex[+b.dataset.i],p=e.sets[e.sets.length-1];e.sets.push({kg:p.kg,r:p.r,ok:false});const y=scrollY;render();scrollTo(0,y)}
  else if(a=='rmset'){S.active.ex[+b.dataset.i].sets.pop();const y=scrollY;render();scrollTo(0,y)}
  else if(a=='finish'){const A=S.active;if(!A.ex.some(e=>e.sets.some(s=>s.ok))){toast('Marca al menos una serie');return}
